@@ -3,74 +3,207 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hammy BG02 — Animazioni Originali &amp; Poster</title>
+  <title>La cricetina Hammy — BG02</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="hero">
-    <div class="badge-pill">🐹 HAMMY BG02 • ORIGINALI GOOGLE VEO</div>
+    <div class="badge-pill">🐹🎀 HAMMY BG02</div>
     <h1>La cricetina Hammy</h1>
     <p class="subtitle">
-      Video originali verticali <strong>9:16 (720×1280)</strong> generati con Google Veo e poster PNG ad alta risoluzione, pronti da scaricare senza ricompressione.
+      Benvenuto nel mondo di Hammy! 🐹🎀 Scopri le sue dolcissime animazioni e scarica video e immagini per personalizzare la tua spilletta.
     </p>
-    <nav class="quick-nav">
-      <a href="#superband">📲 App SuperBand</a>
-      <a href="#galleria">🎬 Galleria (8)</a>
-      <a href="#guida">ℹ️ Guida</a>
+    <nav class="quick-nav" aria-label="Navigazione principale">
+      <a href="#superband">📲 Installa SuperBand</a>
+      <a href="#galleria">🎬 Galleria Hammy</a>
+      <a href="#guida-rapida">✨ Personalizza la BG02</a>
+      <a href="#guida-superband">📱 Guida SuperBand</a>
     </nav>
   </header>
 
   <main class="container">
-    <!-- SEZIONE A: SUPERBAND -->
-    <section id="superband" class="card superband-card">
-      <h2>📲 A. Installa SuperBand</h2>
+    <!-- INSTALLA SUPERBAND (QR e link invariati) -->
+    <section id="superband" class="card superband-card" aria-labelledby="superband-title">
+      <h2 id="superband-title">📲 Installa SuperBand</h2>
       <div class="superband-grid">
         <div class="qr-box">
           <img
             src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&amp;color=ad346c&amp;bgcolor=fff8fb&amp;data=https%3A%2F%2Fplay.google.com%2Fstore%2Fsearch%3Fq%3DSuperBand%26c%3Dapps"
             alt="QR code per cercare SuperBand su Google Play"
-            width="180"
-            height="180"
+            width="160"
+            height="160"
           />
           <a class="btn btn-primary" href="https://play.google.com/store/search?q=SuperBand&amp;c=apps" target="_blank" rel="noopener noreferrer">
             Apri su Google Play
           </a>
         </div>
-        <ol class="steps">
-          <li><strong>Scansiona il QR</strong> (oppure tocca <em>Apri su Google Play</em>) e installa l'app ufficiale <strong>SuperBand</strong> (publisher <em>Shenzhen Well Fitness Management Technology</em>).</li>
-          <li><strong>Accendi la BG02</strong>, attiva il Bluetooth sul telefono e abbinala dall'app SuperBand.</li>
-          <li><strong>Personalizza lo schermo:</strong> apri la sezione quadranti/animazioni in SuperBand e seleziona il video scaricato sul telefono.</li>
-        </ol>
+        <div class="superband-info">
+          <p>Scansiona il QR code con la fotocamera del telefono oppure tocca il pulsante qui sotto per trovare <strong>SuperBand</strong> su Google Play.</p>
+          <p class="note">Il collegamento apre la ricerca ufficiale su Google Play. Nessun login, cookie o pubblicità su questa pagina.</p>
+        </div>
       </div>
-      <p class="note">
-        Il link punta alla ricerca ufficiale su Google Play (nessun pacchetto di terze parti). Non ci sono tracking, pubblicità né login.
-      </p>
     </section>
 
-    <!-- SEZIONE B: GALLERIA ANIMAZIONI -->
-    <section id="galleria">
+    <!-- GALLERIA COMPATTA -->
+    <section id="galleria" aria-labelledby="galleria-title">
       <div class="section-head">
-        <h2>🎬 B. Galleria Animazioni Originali</h2>
-        <p>Set principale <code>main_10</code>: <strong>8 video distinti</strong> (<code>720×1280</code>, <code>8.04 s</code>, <code>24 FPS</code>). Duplicati byte-identici esclusi dal download: <code>110622.mp4 = 110617.mp4</code> e <code>110623.mp4 = 110619.mp4</code>.</p>
+        <h2 id="galleria-title">Le animazioni di Hammy 🎀</h2>
+        <p>Scopri 8 dolcissime animazioni della nostra cricetina! Guarda i video e scarica le tue preferite, insieme alle immagini verticali e quadrate.</p>
       </div>
       <div id="gallery-grid" class="gallery-grid"></div>
     </section>
 
-    <!-- SEZIONE C: GUIDA ALL'UTILIZZO -->
-    <section id="guida" class="card guide-card">
-      <h2>ℹ️ C. Guida all'utilizzo</h2>
-      <ul class="guide-list">
-        <li><strong>File sorgente originali:</strong> tutti i pulsanti di download puntano ai file MP4 originali di Google Veo (<code>720×1280</code>, ~2.7–2.9 MB) e ai poster PNG verticali <code>720×1280</code>, <strong>senza ricompressione</strong>.</li>
-        <li><strong>Conversione per la BG02:</strong> i video originali Veo non sono nel formato nativo della spilletta (MJPEG-AVI <code>240×240</code>). Se usi <strong>SuperBand</strong>, l'app gestisce ritaglio e conversione automaticamente durante l'invio.</li>
-        <li><strong>Niente file 240×240:</strong> le versioni ridotte a <code>240×240</code> (3/4/6 FPS) sono volutamente escluse da questa pagina per conservare la massima qualità originale.</li>
-        <li><strong>Privacy:</strong> sito statico puro (HTML/CSS/JS), zero cookie, zero analytics, zero backend.</li>
-      </ul>
+    <!-- GUIDA RAPIDA BG02 (5 PASSAGGI) -->
+    <section id="guida-rapida" class="card" aria-labelledby="guida-rapida-title">
+      <h2 id="guida-rapida-title">✨ Personalizza la BG02 in 5 passi</h2>
+      <ol class="steps-grid">
+        <li class="step-card">
+          <span class="step-num">1</span>
+          <span class="step-icon" aria-hidden="true">📲</span>
+          <strong>Installa SuperBand</strong>
+          <p>Scarica l'app sul telefono dal link o dal QR qui sopra.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-num">2</span>
+          <span class="step-icon" aria-hidden="true">📶</span>
+          <strong>Collega la BG02</strong>
+          <p>Attiva il Bluetooth e abbina la spilletta dall'app.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-num">3</span>
+          <span class="step-icon" aria-hidden="true">🐹</span>
+          <strong>Scegli Hammy</strong>
+          <p>Apri la galleria e scegli un'animazione o un'immagine.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-num">4</span>
+          <span class="step-icon" aria-hidden="true">⬇️</span>
+          <strong>Scarica sul telefono</strong>
+          <p>Salva il file preferito nella galleria dello smartphone.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-num">5</span>
+          <span class="step-icon" aria-hidden="true">🎀</span>
+          <strong>Personalizza il quadrante</strong>
+          <p>Apri i quadranti in SuperBand e seleziona il file scaricato.</p>
+        </li>
+      </ol>
+      <p class="note">Nota: alcuni video potrebbero richiedere una conversione automatica; la compatibilità dipende dall'app e dal dispositivo.</p>
+    </section>
+
+    <!-- GUIDA COMPLETA SUPERBAND -->
+    <section id="guida-superband" class="card" aria-labelledby="guida-sb-title">
+      <h2 id="guida-sb-title">Come usare SuperBand 📱</h2>
+      <p class="guide-intro">Una guida semplice passo dopo passo, pensata anche per chi usa la spilletta BG02 per la prima volta.</p>
+
+      <div class="accordion">
+        <details>
+          <summary>A. Installazione</summary>
+          <ul>
+            <li>Usa il <strong>QR code</strong> o il pulsante <strong>Apri su Google Play</strong> presenti in alto per cercare l'app <strong>SuperBand</strong>.</li>
+            <li>Installa l'app ufficiale sul telefono.</li>
+            <li>Al primo avvio, concedi solo i permessi richiesti dal sistema per Bluetooth e selezione foto/video (necessari per collegare la spilletta e caricare immagini).</li>
+            <li>Apri SuperBand e tieni la BG02 vicina al telefono.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>B. Collegamento BG02</summary>
+          <ul>
+            <li>Accendi la spilletta BG02.</li>
+            <li>Assicurati che il <strong>Bluetooth</strong> sia attivo sullo smartphone.</li>
+            <li>In SuperBand apri la ricerca dispositivi e attendi la comparsa della BG02.</li>
+            <li>Selezionala per completare l'associazione Bluetooth.</li>
+            <li>Verifica che nell'app risulti connessa e che lo stato batteria sia visibile (quando esposto dal dispositivo).</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>C. Quadranti</summary>
+          <ul>
+            <li>Apri la sezione dedicata ai quadranti in SuperBand.</li>
+            <li>Scegli un quadrante predefinito per fare una prima prova.</li>
+            <li>Avvia l'invio e tieni telefono e BG02 vicini fino al completamento.</li>
+            <li>Controlla lo schermo della spilletta per confermare che il nuovo quadrante sia attivo.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>D. Immagini personalizzate</summary>
+          <ul>
+            <li>Scarica un'<strong>immagine quadrata</strong> di Hammy dalla galleria qui sopra.</li>
+            <li>Apri la personalizzazione del quadrante in SuperBand.</li>
+            <li>Seleziona l'immagine salvata nella galleria del telefono.</li>
+            <li>Adatta l'inquadratura se l'app lo consente (le versioni quadrate sono già pensate per l'area circolare).</li>
+            <li>Avvia il trasferimento e attendi la conferma finale.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>E. Animazioni</summary>
+          <ul>
+            <li>Scarica un <strong>video</strong> di Hammy dalla galleria.</li>
+            <li>Apri la funzione di quadrante animato/video in SuperBand, se disponibile per la tua versione.</li>
+            <li>Seleziona il video dalla galleria del telefono e lascia che l'app gestisca eventuali conversioni richieste.</li>
+            <li>Avvia il trasferimento senza chiudere l'app e senza allontanare la spilletta.</li>
+            <li>Nota: i video originali potrebbero non essere compatibili direttamente senza conversione.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>F. Funzioni aggiuntive</summary>
+          <ul>
+            <li><strong>Confermate sulla BG02:</strong> gestione quadranti personalizzati, trasferimento animazioni brevi tramite SuperBand, collegamento Bluetooth.</li>
+            <li><strong>Da verificare in base alla versione/app:</strong> impostazioni avanzate, controllo remoto della fotocamera e ricezione notifiche di app specifiche.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>G. Problemi comuni (FAQ)</summary>
+          <ul>
+            <li><strong>BG02 non rilevata:</strong> avvicina la spilletta al telefono, controlla che sia accesa e riattiva il Bluetooth.</li>
+            <li><strong>Bluetooth non connesso:</strong> chiudi e riapri SuperBand, poi riprova la connessione dalla schermata dispositivi.</li>
+            <li><strong>Trasferimento interrotto:</strong> tieni il telefono sbloccato vicino alla BG02 e assicurati che la spilletta sia ben carica prima di riprovare.</li>
+            <li><strong>Immagine tagliata:</strong> preferisci l'<em>immagine quadrata</em> di Hammy, progettata per mantenere visibili occhi, musetto, fiocchetto e scritta.</li>
+            <li><strong>Video non accettato:</strong> prova a selezionarlo dalla galleria interna di SuperBand così l'app applica la propria conversione; in alternativa usa l'immagine quadrata.</li>
+            <li><strong>Notifiche non ricevute:</strong> controlla che l'app abbia i permessi necessari sul telefono e che la BG02 risulti connessa.</li>
+          </ul>
+        </details>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>Hammy BG02 • Asset originali Google Veo • Pronto per GitHub Pages</p>
+    <p>Hammy BG02 • Realizzato con affetto in rosa pastello 🐹🎀</p>
   </footer>
+
+  <!-- MODALE DETTAGLIO ANIMAZIONE (uno alla volta, accessibile) -->
+  <div id="detail-modal" class="modal-backdrop" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Chiudi dettaglio">✕</button>
+      <div class="modal-content">
+        <div class="modal-media">
+          <video id="modal-video" controls preload="none" playsinline></video>
+          <div class="modal-square-row">
+            <img id="modal-square" class="square-thumb" alt="" />
+            <div>
+              <strong>Immagine quadrata</strong>
+              <p class="note" style="margin:0;">Ottimizzata per l'area circolare della BG02.</p>
+            </div>
+          </div>
+        </div>
+        <div class="modal-info">
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <div class="btn-group">
+            <a id="dl-video" class="btn btn-primary" href="#" download>⬇ Scarica video</a>
+            <a id="dl-poster" class="btn btn-secondary" href="#" download>🖼 Scarica immagine verticale</a>
+            <a id="dl-square" class="btn btn-secondary" href="#" download>⬜ Scarica immagine quadrata</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
