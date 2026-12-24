@@ -63,7 +63,23 @@ const ITEMS = [
     poster: "assets/posters/110621_FIXING_BOW.png",
     square: "assets/posters_square/110621_FIXING_BOW_1080x1080.png",
   },
-];
+  {
+    id: "RAGE_MODE",
+    title: "RAGE MODE",
+    desc: "Hammy perde la pazienza alla sua scrivania rosa, con un'esplosione alle spalle.",
+    video: "assets/videos/RAGE_MODE.mp4",
+    poster: "assets/posters/RAGE_MODE.png",
+    square: "assets/posters_square/RAGE_MODE_1080x1080.png",
+  },
+  {
+    id: "OFFICE_BESTIE",
+    title: "OFFICE BESTIE",
+    desc: "Hammy chiacchiera con il collega mentre lui risolve un problema al computer.",
+    video: "assets/videos/OFFICE_BESTIE.mp4",
+    poster: "assets/posters/OFFICE_BESTIE.png",
+    square: "assets/posters_square/OFFICE_BESTIE_1080x1080.png",
+  },
+]; 
 
 const grid = document.getElementById("gallery-grid");
 const modal = document.getElementById("detail-modal");
